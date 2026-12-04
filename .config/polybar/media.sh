@@ -1,4 +1,7 @@
 #!/bin/bash
+# dotfiles: personal configuration files for Arch Linux with i3.
+# Copyright (C) 2026 Davis Stanko (https://davisstanko.com)
+# License: GPL-3.0-only (see LICENSE.md).
 
 title=$(playerctl --player=mpd -s metadata title)
 artist=$(playerctl --player=mpd -s metadata artist)
